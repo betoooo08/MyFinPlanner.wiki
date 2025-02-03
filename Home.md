@@ -1,11 +1,11 @@
-## Deliverables
+# Deliverables
 1. [Deliverable 1: Project definition and Software Requirements Specification](Deliverables/Deliverable_1)
 2. [Deliverable 2: Solution design and Functionality preview](Deliverables/Deliverable_2)
 3. [Deliverable 3: MVP](Deliverables/Deliverable_3)
 4. [Deliverable 4: MVP + Documentation](Deliverables/Deliverable_4)
 
-## Reports
-### 1. Weekly Meetings
+# Reports
+## 1. Weekly Meetings
    - [Weekly 1: 2024-01-30](Reports/Weekly_1)
    - [Weekly 2: 2024-02-07](Reports/Weekly_2)
    - [Weekly 3: 2024-02-12](Reports/Weekly_3)
@@ -22,13 +22,13 @@
    - [Weekly 14: 2024-05-07](Reports/Weekly_14)
    - [Weekly 15: 2024-05-14](Reports/Weekly_15)
 
-### 2. Retrospective
+## 2. Retrospective
    - [Retrospective 1](Reports/Retrospective_1)
    - [Retrospective 2](Reports/Retrospective_2)
    - [Retrospective 3](Reports/Retrospective_3)
    - [Retrospective 4](Reports/Retrospective_4)
 
-## Activities
+# Activities
 - [Team members](Activities/Team_Members)
 - [Product vision board](Activities/Product_Vision_Board)
 - [Information Gathering](Activities/Information_Gathering)
