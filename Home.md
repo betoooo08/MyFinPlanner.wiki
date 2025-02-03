@@ -1,5 +1,3 @@
-# Wiki del Proyecto
-
 ## Deliverables
 1. [Deliverable 1: Project definition and Software Requirements Specification](Deliverables/Deliverable_1)
 2. [Deliverable 2: Solution design and Functionality preview](Deliverables/Deliverable_2)
