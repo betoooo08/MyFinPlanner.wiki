@@ -1,4 +1,4 @@
-#Welcome to the MyFinPlanner wiki!#
+*Welcome to the MyFinPlanner wiki!*
 
 Is a service for individuals who need to efficiently manage their personal finances. It is called MyFinPlanner and is a web application that allows users to track their income and expenses, categorize transactions, and receive AI-powered financial insights. Unlike traditional budgeting apps, our service offers an intelligent and automated approach to financial management, helping users optimize their spending and savings effortlessly.
 
