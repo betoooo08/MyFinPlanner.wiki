@@ -6,11 +6,11 @@
 
 # Reports
 ## 1. Weekly Meetings
-   - [Weekly 1: 2024-01-30](Reports/Weekly_1)
-   - [Weekly 2: 2024-02-07](Reports/Weekly_2)
-   - [Weekly 3: 2024-02-12](Reports/Weekly_3)
-   - [Weekly 4: 2024-02-22](Reports/Weekly_4)
-   - [Weekly 5: 2024-02-27](Reports/Weekly_5)
+   - [Weekly 1: 2025-01-30](Reports/Weekly_1)
+   - [Weekly 2: 2025-02-07](Reports/Weekly_2)
+   - [Weekly 3: 2025-02-12](Reports/Weekly_3)
+   - [Weekly 4: 2025-02-22](Reports/Weekly_4)
+   - [Weekly 5: 2025-02-27](Reports/Weekly_5)
    - [Weekly 6: 2024-03-05](Reports/Weekly_6)
    - [Weekly 7: 2024-03-11](Reports/Weekly_7)
    - [Weekly 8: 2024-03-19](Reports/Weekly_8)
