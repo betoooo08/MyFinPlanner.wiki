@@ -28,9 +28,7 @@ El sistema está dirigido a usuarios que deseen mejorar su gestión financiera p
 - Dependencia de conexión a internet para operar correctamente.
 
 ## 2. References
-1. Documentación del curso de Proyecto Integrador.
-2. Guías de buenas prácticas en software financiero.
-3. Repositorio del proyecto en GitHub.
+1. 
 
 ## 3. Specific Requirements
 
