@@ -1,12 +1,10 @@
-# Software Requirements Specification
-
 ## 1. Introduction
 
 ### 1.1 Purpose
-El propósito de este documento es definir los requisitos del software "MyFinPlanner", un gestor de finanzas personales basado en IA. Este sistema permitirá a los usuarios registrar ingresos y gastos, categorizarlos y visualizar su situación financiera mediante gráficos y reportes.
+
 
 ### 1.2 Scope
-El sistema ofrecerá funcionalidades básicas de gestión financiera, incluyendo categorización de gastos, alertas presupuestarias y análisis de patrones de gasto. A futuro, se integrarán recomendaciones personalizadas basadas en IA.
+
 
 ### 1.3 Product Overview
 
