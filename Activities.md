@@ -66,3 +66,5 @@ We’re on a mission to **revolutionize personal finance**. Are you ready to tak
 
 ## UI Kit Activity
 
+## High Level Design 
+
