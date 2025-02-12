@@ -21,3 +21,5 @@
 - [Elevator Pitch](Activities/Elevator_Pitch)
 - [High Level Diagram](Activities/High_Level_Diagram)
 - [UI Kit Activity](Activities/UI_Kit_Activity)
+- [High Level Design](Activities/High_Level_Design)
+
