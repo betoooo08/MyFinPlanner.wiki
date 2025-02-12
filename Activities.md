@@ -1,9 +1,7 @@
-## Activities
-- 
 
 ## Team Members
 - **Alberto Daniel Cervantes Forero**
-- **Martin**
+- **Martin Vanegas Ospina**
 
 ## Product Vision Board
 ![Imagen de WhatsApp 2025-02-02 a las 18 26 27_067ae810](https://github.com/user-attachments/assets/4e1db0f6-6080-4ea3-9f27-82f11c520c8c)
