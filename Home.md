@@ -6,7 +6,7 @@
 
 # Reports
 ## 1. Weekly Meetings
-   
+   - [Meetings](Reports/Weekly Meetings)
 ## 2. Retrospective
    - [Retrospective 1](Reports/Retrospective_1)
    - [Retrospective 2](Reports/Retrospective_2)
