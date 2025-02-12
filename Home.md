@@ -8,10 +8,8 @@
 ## 1. Weekly Meetings
    - [Meetings](Reports/Weekly-Meetings)
 ## 2. Retrospective
-   - [Retrospective 1](Reports/Retrospective_1)
-   - [Retrospective 2](Reports/Retrospective_2)
-   - [Retrospective 3](Reports/Retrospective_3)
-   - [Retrospective 4](Reports/Retrospective_4)
+   - [Retrospectives](Reports/Retrospective_1)
+ 
 
 # Activities
 - [Team members](Activities/Team_Members)
