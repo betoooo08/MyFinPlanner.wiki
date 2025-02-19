@@ -7,10 +7,11 @@
 # Reports
   # Weekly Meetings:
 
- . Meetings
+ - [Meetings](Reports/Meetings)
 
  # Retrospectives
-  . Retrospectives
+  
+- [Retrospective](Reports/Retrospective)
 
 
 # Activities
