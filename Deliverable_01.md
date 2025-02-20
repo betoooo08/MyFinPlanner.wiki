@@ -106,14 +106,25 @@ In essence, **MyFinPlanner** is designed for **anyone determined to improve thei
 
 ## 2. References
 
-Federal Reserve. (n.d.). Survey of Consumer Finances (SCF). Board of Governors of the Federal Reserve System. Retrieved from[ https://www.federalreserve.gov/econres/scfindex.htm](https://www.federalreserve.gov/econres/scfindex.htm)
-Finnhub. (n.d.). Market News API Documentation. Retrieved from[ https://finnhub.io/docs/api/market-news](https://finnhub.io/docs/api/market-news)
-Moneywise. (n.d.). Personal finance statistics. Retrieved from[ https://moneywise.com/research/personal-finance-statistics](https://moneywise.com/research/personal-finance-statistics)
-Pew Research Center. (2024, December 9). Roughly half of Americans are knowledgeable about personal finances. Retrieved from[ https://www.pewresearch.org/short-reads/2024/12/09/roughly-half-of-americans-are-knowledgeable-about-personal-finances/](https://www.pewresearch.org/short-reads/2024/12/09/roughly-half-of-americans-are-knowledgeable-about-personal-finances/)
-Polygon.io. (n.d.). Real-time and historical market data APIs. Retrieved from[ https://polygon.io/](https://polygon.io/)
-PYMNTS. (2025). 78% of U.S. eMerchants want tech upgrades to improve checkout experience. Retrieved from[ https://www.pymnts.com/checkout-conversion/2025/78-of-us-emerchants-want-tech-upgrades-to-improve-checkout-experience/](https://www.pymnts.com/checkout-conversion/2025/78-of-us-emerchants-want-tech-upgrades-to-improve-checkout-experience/)
-USA Facts. (n.d.). Retirement savings data project. Retrieved from[ https://usafacts.org/data-projects/retirement-savings](https://usafacts.org/data-projects/retirement-savings)
-Alpha Vantage. (n.d.). Stock market and financial data APIs. Retrieved from[ https://www.alphavantage.co/](https://www.alphavantage.co/)
-ChatGPT. (2025). Assistance in writing, formatting, and structuring content for MyFinPlanner. OpenAI.
+## 📚 References  
+
+- **Federal Reserve.** (n.d.). *Survey of Consumer Finances (SCF).* Board of Governors of the Federal Reserve System. Retrieved from [https://www.federalreserve.gov/econres/scfindex.htm](https://www.federalreserve.gov/econres/scfindex.htm)  
+
+- **Finnhub.** (n.d.). *Market News API Documentation.* Retrieved from [https://finnhub.io/docs/api/market-news](https://finnhub.io/docs/api/market-news)  
+
+- **Moneywise.** (n.d.). *Personal finance statistics.* Retrieved from [https://moneywise.com/research/personal-finance-statistics](https://moneywise.com/research/personal-finance-statistics)  
+
+- **Pew Research Center.** (2024, December 9). *Roughly half of Americans are knowledgeable about personal finances.* Retrieved from [https://www.pewresearch.org/short-reads/2024/12/09/roughly-half-of-americans-are-knowledgeable-about-personal-finances/](https://www.pewresearch.org/short-reads/2024/12/09/roughly-half-of-americans-are-knowledgeable-about-personal-finances/)  
+
+- **Polygon.io.** (n.d.). *Real-time and historical market data APIs.* Retrieved from [https://polygon.io/](https://polygon.io/)  
+
+- **PYMNTS.** (2025). *78% of U.S. eMerchants want tech upgrades to improve checkout experience.* Retrieved from [https://www.pymnts.com/checkout-conversion/2025/78-of-us-emerchants-want-tech-upgrades-to-improve-checkout-experience/](https://www.pymnts.com/checkout-conversion/2025/78-of-us-emerchants-want-tech-upgrades-to-improve-checkout-experience/)  
+
+- **USA Facts.** (n.d.). *Retirement savings data project.* Retrieved from [https://usafacts.org/data-projects/retirement-savings](https://usafacts.org/data-projects/retirement-savings)  
+
+- **Alpha Vantage.** (n.d.). *Stock market and financial data APIs.* Retrieved from [https://www.alphavantage.co/](https://www.alphavantage.co/)  
+
+- **ChatGPT.** (2025). *Assistance in writing, formatting, and structuring content for MyFinPlanner.* OpenAI.  
+
 
 ---
