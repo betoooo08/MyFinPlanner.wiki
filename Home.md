@@ -1,5 +1,5 @@
 # Deliverables
-1. [Deliverable 1: Project definition and Software Requirements Specification](Deliverables/Deliverable_01)
+1. [Deliverable 1: Project definition and Software Requirements Specification](Deliverable_01)
 2. [Deliverable 2: Solution design and Functionality preview](Deliverables/Deliverable_2)
 3. [Deliverable 3: MVP](Deliverables/Deliverable_3)
 4. [Deliverable 4: MVP + Documentation](Deliverables/Deliverable_4)
