@@ -1,4 +1,4 @@
-# 📅 Meeting 3 - Sprint Planning & Backlog Finalization  
+# Sprint Planning & Backlog Finalization  
 
 ## Alberto  
 - ✅ Reviewed and refined the backlog with Martín.  
