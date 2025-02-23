@@ -1,0 +1,1 @@
+![Imagen de WhatsApp 2025-02-02 a las 20 18 27_7fe3fb25](https://github.com/user-attachments/assets/a77c36f5-7b83-47c7-b8db-b1fab9ec09ac)
