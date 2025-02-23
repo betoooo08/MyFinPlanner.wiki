@@ -31,7 +31,6 @@
 - [Project References](Project-References)
 - [Functional Requirements](Functional-Requirements)
 - [Domain Model](Domain-Model)
-
----
-
-# 🚀 [Elevator Pitch - MyFinPlanner](Elevator-Pitch)
+- [Elevator Pitch](Elevator-Pitch)
+- [High Level Diagram](High-Level-Diagram)
+- [UI Kit Activity](UI-Kit-Activity)
