@@ -1,4 +1,4 @@
-# 📅 Meeting 2 - Defining Requirements & Organization  
+# Defining Requirements & Organization  
 
 ## Alberto  
 - ✅ Wrote user stories to represent different user profiles.  
