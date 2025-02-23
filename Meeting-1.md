@@ -1,4 +1,4 @@
-#Project Planning  
+# Project Planning  
 
 ## Alberto  
 - ✅ Defined the general idea of the project and its purpose.  
