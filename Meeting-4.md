@@ -1,4 +1,4 @@
-# 📅 Meeting 4 - Starting Development & First Mockups  
+# Starting Development & First Mockups  
 
 ## Alberto  
 - ✅ Created initial sketches for the app’s UI and navigation.  
