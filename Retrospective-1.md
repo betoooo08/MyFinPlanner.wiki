@@ -1,11 +1,14 @@
 ## ✅ What Went Well
-- La organización del backlog fue clara y efectiva.  
-- El equipo cumplió con los objetivos del sprint.
+
+- Backlog´s organization was quite precise and efective.
+- The Team accomplished the sprint objectives 
 
 ## 🔍 What Could Be Improved
-- Mejorar la comunicación diaria.  
-- Revisar el alcance de las tareas asignadas.
+
+- Improve weekly communication between members   
+- Review the scope of assigned tasks.
 
 ## 📌 Action Items
-- Programar reuniones breves diarias (daily stand-ups).  
-- Asignar tareas con tiempos estimados más realistas.  
+
+- Schedule weekly stand-ups. 
+- Assign tasks with more realistic time estimations
