@@ -1,6 +1,6 @@
 ## ✅ What Went Well
 
-- Backlog´s organization was quite precise and efective.
+- Backlog's organization was quite precise and efective.
 - The Team accomplished the sprint objectives 
 
 ## 🔍 What Could Be Improved
