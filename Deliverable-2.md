@@ -5,10 +5,10 @@
 ## 1. Architecture & Data  
 
 ### 1.1 Deployment Diagram  
-*(Include the deployment diagram here.)*  
-
+![DeploymentModel](https://github.com/user-attachments/assets/9aa1f839-3b54-4804-a64a-ce409d9d2f9b)
+ 
 ### 1.2 Component Diagram  
-*(Include the component diagram here.)*  
+![Imagen de WhatsApp 2025-03-15 a las 23 04 36_853162f2](https://github.com/user-attachments/assets/e20266f7-ec00-469a-b19f-aa257521e27d)
 
 ### 1.3 Data Model  
 
