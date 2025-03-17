@@ -18,15 +18,13 @@
 
 ## 2. Mockups  
 
-Represent graphically (at wireframe or mockup level) the views or windows of the solution where the requirements of Sprint 2 are reflected. The graphics should implicitly answer the following questions:  
 
-- **What?** The main content groups.  
-- **Where?** The structure of the information.  
-- **How?** The basic description and visualization of the user-interface interaction.  
-
-### Guidelines and Examples:  
-- [Wireframe vs Mockup vs Prototype - Brainhub](https://brainhub.eu/blog/difference-between-wireframe-mockup-prototype/)  
-- [Selection of Prototyping Tools - Mockplus](https://www.mockplus.com/blog/post/wireframe-mockup-prototype-selection-of-prototyping-tools)  
+![WhatsApp Image 2025-03-16 at 7 10 01 PM](https://github.com/user-attachments/assets/19448d6a-81a6-4c74-8107-7f9a408222a3)
+![WhatsApp Image 2025-03-16 at 7 11 00 PM](https://github.com/user-attachments/assets/6cde06fb-4435-4654-bba5-51be6e04dd2b)
+![WhatsApp Image 2025-03-16 at 7 11 32 PM](https://github.com/user-attachments/assets/51ec7c12-bffb-4e86-9fee-0d2525dd58fd)
+![WhatsApp Image 2025-03-16 at 7 12 36 PM](https://github.com/user-attachments/assets/3ce780f0-55bc-4afe-a462-c41010a5a839)
+![WhatsApp Image 2025-03-16 at 7 13 17 PM](https://github.com/user-attachments/assets/4d61daa6-cd20-42a6-8eac-3f037ee926fe)
+![WhatsApp Image 2025-03-16 at 7 13 45 PM](https://github.com/user-attachments/assets/c503b9b1-125b-49a7-9660-3f748b44472d)
 
 ---
 
