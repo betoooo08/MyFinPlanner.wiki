@@ -11,5 +11,5 @@
 ✅ Developed the **backend logic** to fetch and display user financial summaries.  
 ✅ Optimized the transaction model for better data handling.  
 ✅ Worked on backend validation and error handling for transactions.  
-❗ **Challenge**: Ensuring **real-time updates** without performance bottlenecks.  
-📌 **Plan**: Implement AJAX for smoother dashboard interactions.  
+❗ **Challenge:** Improving the UI/UX with better styling and interactivity.  
+📌 **Plan:** Explore and implement CSS and JavaScript enhancements for a smoother user experience.  
