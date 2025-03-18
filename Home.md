@@ -14,6 +14,7 @@
 - [Meeting 2 - Defining Requirements & Organization](Meeting-2)
 - [Meeting 3 - Sprint Planning & Backlog Finalization](Meeting-3)
 - [Meeting 4 - Starting Development & First Mockups](Meeting-4)
+- [Meeting 5 - Dashboard & Transaction Enhancements](Meeting-5)
 
 ## 🔄 Retrospectives
 - [Retrospective 1](Retrospective-1)
