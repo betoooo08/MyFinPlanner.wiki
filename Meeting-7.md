@@ -1,4 +1,4 @@
-# **Week 8 - Budgeting System & UI Integration**
+# **Week 7 - Budgeting System & UI Integration**
 ## **Alberto**
 ✅ Finalized UI elements for the **budgeting system**.  
 ✅ Designed an interactive way to set and track budgets.  
