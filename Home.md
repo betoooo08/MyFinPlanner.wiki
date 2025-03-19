@@ -17,7 +17,7 @@
 - [Meeting 5 - Dashboard & Transaction Enhancements](Meeting-5)
 - [Meeting 6 -  UI/UX & Mockups Finalization](Meeting-6)
 - [Meeting 7 -  Budgeting System & UI Integration](Meeting-7)
-
+- [Meeting 8 -  Architecture & Data Modeling](Meeting-8)
 
 ## 🔄 Retrospectives
 - [Retrospective 1](Retrospective-1)
