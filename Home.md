@@ -15,7 +15,9 @@
 - [Meeting 3 - Sprint Planning & Backlog Finalization](Meeting-3)
 - [Meeting 4 - Starting Development & First Mockups](Meeting-4)
 - [Meeting 5 - Dashboard & Transaction Enhancements](Meeting-5)
-- [Meeting 6 - Week 6 - UI/UX & Mockups Finalization](Meeting-6)
+- [Meeting 6 -  UI/UX & Mockups Finalization](Meeting-6)
+- [Meeting 7 -  Budgeting System & UI Integration](Meeting-7)
+
 
 ## 🔄 Retrospectives
 - [Retrospective 1](Retrospective-1)
