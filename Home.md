@@ -18,6 +18,7 @@
 - [Meeting 6 -  UI/UX & Mockups Finalization](Meeting-6)
 - [Meeting 7 -  Budgeting System & UI Integration](Meeting-7)
 - [Meeting 8 -  Architecture & Data Modeling](Meeting-8)
+- [Meeting 9 - Investments & API Integration ](Meeting-9)
 
 ## 🔄 Retrospectives
 - [Retrospective 1](Retrospective-1)
