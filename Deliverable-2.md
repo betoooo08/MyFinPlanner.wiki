@@ -34,6 +34,6 @@ https://github.com/betoooo08/MyFinPlanner
 
 ## 4. Video  
 
-
+https://youtu.be/w_Zdcv7vrmw
 
 
