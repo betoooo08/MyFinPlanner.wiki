@@ -3,7 +3,7 @@
 ## ✅ **What Went Well**
 - Significant progress was made, including integrating the Investments API.
 - Budgets feature was successfully implemented.
-- We received positive feedback from the professor on the team's progress.
+- We received positive feedback from the teacher on the team's progress.
 
 ## 🔍 **What Could Be Improved**
 - Better organization and communication regarding GitHub workflows.
