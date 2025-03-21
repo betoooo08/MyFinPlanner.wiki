@@ -30,30 +30,10 @@
 
 ## 3. Repository  
 
-- Create a **GitHub repository** containing commits from each team member.  
-- Ensure that each commit includes **descriptive and clear comments**.  
-- Add a `requirements.txt` file listing all required libraries that need to be installed before executing the program.  
-- Include a `README.md` file with:  
-  - Instructions for running the program.  
-  - Necessary commands and their respective parameters.  
-
----
+https://github.com/betoooo08/MyFinPlanner
 
 ## 4. Video  
 
-- **Add the link to the video**, ensuring access (YouTube, Vimeo).  
-- **All team members must appear at some point in the video.**  
-- **Video length:** Between **4:00 and 5:00 minutes**.  
 
-### Video Structure:  
 
-1. **Pitch** (presented by ONE team member) – *[Reference Video](https://youtu.be/554Fwv7jQMI)* *(~1:00 min)*  
-   - Team members  
-   - Project name  
-   - Problem  
-   - Solution  
-   - Where you are and where you want to go  
 
-2. **Explanation of requirements addressed for this delivery** *(~2:00 min)*  
-
-3. **Evidence of compliance with planned requirements for this iteration** *(~2:00 min)*  
