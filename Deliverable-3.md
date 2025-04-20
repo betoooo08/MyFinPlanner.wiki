@@ -30,7 +30,7 @@ The relational database model was refined to support core financial functionalit
 **Entity-Relationship Diagram (ERD):**  
 ![Data Model](https://github.com/user-attachments/assets/3f716c6e-7799-45ce-8604-2ef9c98b922e)
 
-**Divided by Apps:**
+**Diagram with Apps division:**
 
 ![Data Model (Apps division)](https://github.com/user-attachments/assets/60831026-5dd4-4cb5-98fc-e6dbeee70886)
 
@@ -73,8 +73,6 @@ The relational database model was refined to support core financial functionalit
 The Investment app has been refactored into two separate models: `Investment` and `InvestmentSymbol`. This change improves data integrity and better aligns with the integration of the **FinnHub API** for real-time stock and crypto symbol retrieval.
 
 - Each `Investment` now references a single `InvestmentSymbol`, allowing a clear and consistent link between user-owned assets and their corresponding financial data.
-- Irrelevant attributes such as `purchaseDate` and `symbol` (as an image-type attribute) were removed to streamline the model.
--Allows a proper association of each stock symbol with a singular investment the user owns or wants to add
 -Irrelevant attributes such as `purchaseDate` and `symbol` (as an image-type attribute) were removed as they were irrelevant for the project
 - A new `type` attribute was added to the `InvestmentSymbol` model (e.g., stock, crypto) to enable more effective categorization and filtering of investment types.
 
@@ -92,13 +90,6 @@ The `AIInsight` model was created to store and manage the financial insights gen
 - Streamlined the model to better support integration with the OpenAI API and simplify data handling.
 
 This structure improves traceability and allows us to categorize and personalize insights based on different user interactions within the platform.
-
-1. Models are now organized into distinct apps:
-
-1. **Finances**: Transaction, Category, Budget, Goal, GoalContribution
-2. **Investments**: Investment, InvestmentSymbol
-3. **Analytics**: Report
-4. **Accounts**: User authentication (using Django's built-in User model)
 
 6. **Reports and User Model**
 
