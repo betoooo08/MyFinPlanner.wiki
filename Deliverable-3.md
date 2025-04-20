@@ -73,7 +73,7 @@ The relational database model was refined to support core financial functionalit
 The Investment app has been refactored into two separate models: `Investment` and `InvestmentSymbol`. This change improves data integrity and better aligns with the integration of the **FinnHub API** for real-time stock and crypto symbol retrieval.
 
 - Each `Investment` now references a single `InvestmentSymbol`, allowing a clear and consistent link between user-owned assets and their corresponding financial data.
--Irrelevant attributes such as `purchaseDate` and `symbol` (as an image-type attribute) were removed as they were irrelevant for the project
+- Irrelevant attributes such as `purchaseDate` and `symbol` (as an image-type attribute) were removed as they were irrelevant for the project
 - A new `type` attribute was added to the `InvestmentSymbol` model (e.g., stock, crypto) to enable more effective categorization and filtering of investment types.
 
 5. **AIInsight Model**
