@@ -35,7 +35,189 @@ The relational database model was refined to support core financial functionalit
 ![Data Model (Apps division)](https://github.com/user-attachments/assets/60831026-5dd4-4cb5-98fc-e6dbeee70886)
 
 
-**Data Dictionary:**
+#### **Data Dictionaries:**
+
+
+#### Users
+| This table stores user account information |
+
+| Attribute Name | Data Type | Primary Key | Not Null | Attribute Description | AutoInc |
+|---|---|---|---|---|---|
+| id | Int | PK | NN | Unique user identifier | Yes |
+| username | String |  | NN | User login name |  |
+| password | String |  | NN | Encrypted password |  |
+| email | String |  | NN | User email address |  |
+| is_active | Boolean |  | NN | Account active status |  |
+| is_staff | Boolean |  | NN | Staff permissions flag |  |
+| date_joined | Datetime |  | NN | Account creation timestamp |  |
+|---|---|---|---|---|---|
+| IndexName |  | IndexType |  | Attribute |  |
+| PRIMARY |  | PRIMARY |  | id |  |
+
+---
+
+#### Transactions
+| This table stores all financial transactions |
+
+| Attribute Name | Data Type | Primary Key | Not Null | Attribute Description | AutoInc |
+|---|---|---|---|---|---|
+| id | Int | PK | NN | Unique transaction ID | Yes |
+| user_id | Int |  | NN | Associated user ID |  |
+| amount | Decimal |  | NN | Transaction amount |  |
+| description | String |  |  | Transaction description |  |
+| category_id | Int |  | NN | Category classification |  |
+| transaction_type | String |  | NN | Income/Expense type |  |
+| date | Date |  | NN | Transaction date |  |
+| merchant | String |  |  | Merchant name |  |
+| created_at | Datetime |  | NN | Record creation timestamp |  |
+|---|---|---|---|---|---|
+| IndexName |  | IndexType |  | Attribute |  |
+| PRIMARY |  | PRIMARY |  | id |  |
+| FOREIGN |  | FOREIGN |  | user_id |  |
+| FOREIGN |  | FOREIGN |  | category_id |  |
+
+---
+
+#### Categories
+| This table stores transaction categories |
+
+| Attribute Name | Data Type | Primary Key | Not Null | Attribute Description | AutoInc |
+|---|---|---|---|---|---|
+| id | Int | PK | NN | Unique category ID | Yes |
+| name | String |  | NN | Category name |  |
+| category_type | String |  | NN | Income/Expense classification |  |
+| icon | String |  |  | Display icon |  |
+| color | String |  |  | Display color |  |
+|---|---|---|---|---|---|
+| IndexName |  | IndexType |  | Attribute |  |
+| PRIMARY |  | PRIMARY |  | id |  |
+
+---
+
+#### Budgets
+| This table stores user budgeting information |
+
+| Attribute Name | Data Type | Primary Key | Not Null | Attribute Description | AutoInc |
+|---|---|---|---|---|---|
+| id | Int | PK | NN | Unique budget ID | Yes |
+| user_id | Int |  | NN | Owner user ID |  |
+| category_id | Int |  | NN | Budget category |  |
+| amount | Decimal |  | NN | Budgeted amount |  |
+| spent | Decimal |  | NN | Amount spent |  |
+| period | String |  | NN | Budget period (monthly/yearly) |  |
+| alert_threshold | Int |  |  | Spending alert percentage |  |
+|---|---|---|---|---|---|
+| IndexName |  | IndexType |  | Attribute |  |
+| PRIMARY |  | PRIMARY |  | id |  |
+| FOREIGN |  | FOREIGN |  | user_id |  |
+| FOREIGN |  | FOREIGN |  | category_id |  |
+
+---
+
+#### Goals
+| This table stores financial goals |
+
+| Attribute Name | Data Type | Primary Key | Not Null | Attribute Description | AutoInc |
+|---|---|---|---|---|---|
+| id | Int | PK | NN | Unique goal ID | Yes |
+| user_id | Int |  | NN | Owner user ID |  |
+| name | String |  | NN | Goal name |  |
+| target_amount | Decimal |  | NN | Target amount |  |
+| current_amount | Decimal |  | NN | Current saved amount |  |
+| deadline | Date |  | NN | Target completion date |  |
+| description | Text |  |  | Detailed description |  |
+|---|---|---|---|---|---|
+| IndexName |  | IndexType |  | Attribute |  |
+| PRIMARY |  | PRIMARY |  | id |  |
+| FOREIGN |  | FOREIGN |  | user_id |  |
+
+
+#### Investments
+| This table stores investment portfolio data |
+
+| Attribute Name | Data Type | Primary Key | Not Null | Attribute Description | AutoInc |
+|---|---|---|---|---|---|
+| id | Int | PK | NN | Unique investment ID | Yes |
+| user_id | Int |  | NN | Owner user ID |  |
+| symbol_id | Int |  | NN | Investment symbol reference |  |
+| name | String |  | NN | Investment name |  |
+| shares | Decimal |  | NN | Number of shares |  |
+| purchase_price | Decimal |  | NN | Original purchase price |  |
+| current_price | Decimal |  | NN | Current market price |  |
+|---|---|---|---|---|---|
+| IndexName |  | IndexType |  | Attribute |  |
+| PRIMARY |  | PRIMARY |  | id |  |
+| FOREIGN |  | FOREIGN |  | user_id |  |
+| FOREIGN |  | FOREIGN |  | symbol_id |  |
+
+#### GoalContributions
+| This table stores contributions made towards financial goals |
+
+| Attribute Name | Data Type | Primary Key | Not Null | Attribute Description | AutoInc |
+|---|---|---|---|---|---|
+| id | Int | PK | NN | Unique contribution ID | Yes |
+| goal_id | Int |  | NN | Associated goal ID |  |
+| amount | Decimal |  | NN | Contribution amount |  |
+| date | Date |  | NN | Contribution date |  |
+|---|---|---|---|---|---|
+| IndexName |  | IndexType |  | Attribute |  |
+| PRIMARY |  | PRIMARY |  | id |  |
+| FOREIGN |  | FOREIGN |  | goal_id |  |
+
+---
+
+#### InvestmentSymbols
+| This table stores reference data for investment symbols |
+
+| Attribute Name | Data Type | Primary Key | Not Null | Attribute Description | AutoInc |
+|---|---|---|---|---|---|
+| id | Int | PK | NN | Unique symbol ID | Yes |
+| symbol | String |  | NN | Ticker symbol |  |
+| name | String |  | NN | Company/fund name |  |
+| type | String |  | NN | Investment type (stock/bond/etc) |  |
+|---|---|---|---|---|---|
+| IndexName |  | IndexType |  | Attribute |  |
+| PRIMARY |  | PRIMARY |  | id |  |
+
+---
+
+#### Reports
+| This table stores generated financial reports |
+
+| Attribute Name | Data Type | Primary Key | Not Null | Attribute Description | AutoInc |
+|---|---|---|---|---|---|
+| id | Int | PK | NN | Unique report ID | Yes |
+| user_id | Int |  | NN | Owner user ID |  |
+| name | String |  | NN | Report name |  |
+| description | Text |  |  | Report description |  |
+| category | String |  | NN | Report category |  |
+| format | String |  | NN | File format (PDF/CSV) |  |
+| start_date | Date |  | NN | Report period start |  |
+| end_date | Date |  | NN | Report period end |  |
+| file | File |  | NN | Generated file |  |
+| created_at | Datetime |  | NN | Creation timestamp |  |
+|---|---|---|---|---|---|
+| IndexName |  | IndexType |  | Attribute |  |
+| PRIMARY |  | PRIMARY |  | id |  |
+| FOREIGN |  | FOREIGN |  | user_id |  |
+
+---
+
+#### AIInsights
+| This table stores AI-generated financial insights |
+
+| Attribute Name | Data Type | Primary Key | Not Null | Attribute Description | AutoInc |
+|---|---|---|---|---|---|
+| id | Int | PK | NN | Unique insight ID | Yes |
+| user_id | Int |  | NN | Owner user ID |  |
+| prompt | Text |  | NN | User query prompt |  |
+| response | Text |  | NN | AI-generated response |  |
+| timestamp | Datetime |  | NN | Generation time |  |
+| insight_type | String |  | NN | Insight category |  |
+|---|---|---|---|---|---|
+| IndexName |  | IndexType |  | Attribute |  |
+| PRIMARY |  | PRIMARY |  | id |  |
+| FOREIGN |  | FOREIGN |  | user_id |  |
 
 
 **Changes made:**  
