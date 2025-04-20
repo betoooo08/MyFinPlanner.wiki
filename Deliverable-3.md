@@ -25,7 +25,7 @@ This diagram represents the software components and their dependencies. Below is
 ---
 
 ### 1.3 Data Model
-The relational database model was improved to reflect budgets, goals, transactions, and user interactions.
+The relational database model was refined to support core financial functionalities and user interactions, including structured handling of budgets, transactions, goals, investments, reports, and AI-generated insights.
 
 **Entity-Relationship Diagram (ERD):**  
 ![Data Model](https://github.com/user-attachments/assets/3f716c6e-7799-45ce-8604-2ef9c98b922e)
