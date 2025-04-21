@@ -19,6 +19,12 @@
 - [Meeting 7 -  Budgeting System & UI Integration](Meeting-7)
 - [Meeting 8 -  Architecture & Data Modeling](Meeting-8)
 - [Meeting 9 - Investments & API Integration ](Meeting-9)
+- [Meeting 10 - Investments Visualization ](Meeting-10)
+- [Meeting 11 - HomePage implementation and UI Enhancements ](Meeting-11)
+- [Meeting 12 - Goal Tracking & Budget Linking ](Meeting-12)
+- [Meeting 13 - AI Integration ](Meeting-13)
+
+---
 
 ## 🔄 Retrospectives
 - [Retrospective 1](Retrospective-1)
