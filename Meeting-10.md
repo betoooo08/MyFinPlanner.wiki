@@ -22,4 +22,4 @@
 
 ❗ **Challenge**: Balancing data accuracy and performance in visual updates.
 
-📌 **Plan**: Prepare the Investments testing for Sprint 04.
+📌 **Plan**: Prepare the Investments testing for correct functionality 
