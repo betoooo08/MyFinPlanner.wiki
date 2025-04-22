@@ -17,7 +17,7 @@ Below is the updated deployment diagram, considering the requirements implemente
 This diagram represents the software components and their dependencies. Below is the updated component diagram:
 
 **Component Diagram:**  
-![Component Diagram](path/to/your/component-diagram.png)
+![image](https://github.com/user-attachments/assets/84d79011-e860-4b97-83a1-cb35ddc682b3)
 
 **Changes made:**  
 - Changes for this diagram
