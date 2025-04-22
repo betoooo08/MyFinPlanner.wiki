@@ -20,7 +20,10 @@ This diagram represents the software components and their dependencies. Below is
 ![image](https://github.com/user-attachments/assets/84d79011-e860-4b97-83a1-cb35ddc682b3)
 
 **Changes made:**  
-- Changes for this diagram
+- Se unificaron los flujos principales entre **Accounts**, **Finances**, **Investments** y **Analytics** para reflejar el recorrido de datos al autenticarse y operar
+- Se diferenció visualmente el flujo “hacia adelante” (flechas negras) de la retroalimentación de datos (flechas naranjas)
+- Se ajustaron las dependencias internas de funcionalidades (p. ej. edición de transacciones, presupuestos, seguimiento de inversiones, análisis AI)
+- Se mejoró la claridad general y la consistencia de colores en el diagrama
 
 ---
 
