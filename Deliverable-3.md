@@ -292,7 +292,7 @@ The relational database model was refined to support core financial functionalit
 ![Logo](path/to/your/logo.png)
 
 - **Slogan:**  
-_""_
+_"Make Every Peso Count"_
 
 - **Main Interfaces:**  
 
