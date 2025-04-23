@@ -335,6 +335,22 @@ Across the main interfaces,The **brand color palette** is clearly applied throug
 **Goals screen:**  
 ![image](https://github.com/user-attachments/assets/b9dc890b-496f-4007-a31c-43668e624b0c)
 
+**USABILITY CRITERIA**
+
+| **Usability Principle**                                      | **Rating (1 to 5)** | **Notes**                                                                 |
+|--------------------------------------------------------------|---------------------|---------------------------------------------------------------------------|
+| **1) Visibility of system status**                           | 3                   | The system does not clearly show the status of user actions.              |
+| **2) Match between system and the real world (User language)**| 4                   | The language is clear and user-oriented but could be improved.           |
+| **3) User control and freedom**                              | 5                   | Users have clear options for navigating and performing actions.          |
+| **4) Consistency and standards**                             | 4                   | The interface follows common standards, though some areas could improve. |
+| **5) Error prevention**                                      | 5                   | Validations are implemented to prevent form-related errors.              |
+| **6) Recognition rather than recall**                        | 5                   | Visual elements reduce the user's memory load effectively.               |
+| **7) Flexibility and efficiency of use**                     | 3                   | Lacks advanced shortcuts for experienced users.                          |
+| **8) Aesthetic and minimalist design**                       | 5                   | The design is clean, modern, and focused on essentials.                  |
+| **9) Help users recognize, diagnose, and recover from errors**| 3                   | Error messages are basic and could be more descriptive.                  |
+| **10) Help and documentation**                               | 2                   | There is no integrated help or documentation in the interface.           |
+
+
 ---
 
 ## 3. Repository
