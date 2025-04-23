@@ -299,28 +299,30 @@ _"Make Every Peso Count"_
 Screens where the brand identity is clearly integrated:
 
 **Home Screen:**
-![Home Screenshot](path/to/your/screenshot-home.png)
+![image](https://github.com/user-attachments/assets/8de77769-002f-43b0-ab23-087260dd52b7)
+
+![image](https://github.com/user-attachments/assets/5eac0b58-8b2b-4d03-ab4b-599bdfe49fcf)
 
 On the Home Screen, the **logo**, **slogan**, **mission**, and **vision** are prominently displayed and well-integrated, as shown in the screenshots above.
 
-Across the main interfaces, the **logo** is consistently visible in the **top navigation bar**, and the **brand color palette** is clearly applied throughout the design, reinforcing the project's visual identity.
+Across the main interfaces,The **brand color palette** is clearly applied throughout the design, reinforcing the project's visual identity.
 
 **Main dashboard screen:**  
-![Dashboard Screenshot](path/to/your/screenshot-dashboard.png)
+![image](https://github.com/user-attachments/assets/03a80323-61ce-4e7b-a810-0d245b2630e6)
 
 **Transactions screen:**  
-![Transactions Screenshot](path/to/your/screenshot-transactions.png)
+![image](https://github.com/user-attachments/assets/79e79e68-9cf4-435e-ab77-db9f491a553a)
 
 **Budgets screen**
 
-![Budgets Screenshot](path/to/your/screenshot-budgets.png)
+![image](https://github.com/user-attachments/assets/49422e4c-49b7-459b-85a6-ea5e74b497c2)
 
 **Investments screen**
 
-![Budgets Screenshot](path/to/your/screenshot-investments.png)
+![image](https://github.com/user-attachments/assets/096fc345-4037-4164-93f3-bc74244b5055)
 
 **Goals screen:**  
-![Goals Screenshot](path/to/your/screenshot-goals.png)
+![image](https://github.com/user-attachments/assets/b9dc890b-496f-4007-a31c-43668e624b0c)
 
 ---
 
