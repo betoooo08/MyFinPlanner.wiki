@@ -301,6 +301,10 @@ The relational database model was refined to support core financial functionalit
 - **Slogan:**  
 _"Make Every Peso Count"_
 
+- **Color Palette**
+
+![AdobeColor-My Color Theme (3)](https://github.com/user-attachments/assets/a76c9e47-da71-4e89-a909-2f4dae409be2)
+
 - **Main Interfaces:**  
 
 Screens where the brand identity is clearly integrated:
