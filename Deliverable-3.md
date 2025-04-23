@@ -6,10 +6,16 @@
 Below is the updated deployment diagram, considering the requirements implemented in this sprint.
 
 **Deployment Diagram:**  
-![Deployment Diagram](https://github.com/user-attachments/assets/9aa1f839-3b54-4804-a64a-ce409d9d2f9b)
+![DeploymentModelF drawio (2)](https://github.com/user-attachments/assets/1fd9993b-418a-42d5-a915-6b7aec9916f1)
 
 **Changes made:**  
-- Changes made for this diagram
+- Se reemplazó el bloque “Bootstrap SERVER” por un dispositivo “Static Files” dedicado para servir CSS/JS  
+- Se externalizó la conexión con OpenAI a un nodo “OpenAI API” usando `.env` y la variable `SECRET_KEY`  
+- Se renombró el bloque de base de datos de “SQLite3” a “SQLite” para ajustarse a la configuración real  
+- Se agrupó el conjunto de apps (Accounts, Finances, Investments, Analytics) dentro de “MyFinPlanner Django Project”  
+- Se etiquetaron los enlaces: `HTTP` para cliente-servidor, `Static Files` para archivos estáticos y `.env` para variables sensibles  
+- Se mejoró la coherencia visual y organizativa para reflejar con precisión la arquitectura de despliegue en GCP  
+
 ---
 
 ### 1.2 Component Diagram
