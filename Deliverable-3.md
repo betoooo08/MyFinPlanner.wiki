@@ -289,7 +289,8 @@ The relational database model was refined to support core financial functionalit
 ## 2. Corporate Image
 
 - **Logo:**  
-![Logo](path/to/your/logo.png)
+
+![Logo MyFinPlanner](https://github.com/user-attachments/assets/c11ba42f-3028-4f3c-86c9-203fc0a77384)
 
 - **Slogan:**  
 _"Make Every Peso Count"_
