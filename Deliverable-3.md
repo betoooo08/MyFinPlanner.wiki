@@ -397,6 +397,12 @@ Retrospective available at Project's Wiki
 
 ---
 
+### 5.4 Video
+
+https://youtu.be/DnFV_mBm5D8
+
+---
+
 ## 6. Sprint Review (In Class)
 
 **Pitch:** Delivered by one team member.
