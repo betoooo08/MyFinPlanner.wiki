@@ -368,11 +368,6 @@ Requirements for the project are available at requierements.txt in the repositor
 - **Readme.md:**
 Readme.md updated with clear instructions for running the program 
 
-## 4. Video
-
-**Video Link:**  
-[Watch the video on YouTube](#) <!-- Replace # with actual video link -->
-
 ---
 
 ## 5. Project Management
