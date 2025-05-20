@@ -4,13 +4,33 @@
 
 ## 1️⃣ **Project Requirements**
 
+## 1️⃣ **Project Requirements**
+
 | **Requirement ID** | **Requirement Description** | **Developed** | **Sprint** |
 |--------------------|-----------------------------|---------------|------------|
-|                    |                             | Yes / No       |            |
-|                    |                             |               |            |
-|                    |                             |               |            |
-|                    |                             |               |            |
-|                    |                             |               |            |
+| FR01 | Sign Up | **Yes** | 4 |
+| FR02 | Log‑In | **Yes** | 4 |
+| FR03 | Password Recovery | **Yes** | 4 |
+| FR04 | Transaction Details | **Yes** | 1 |
+| FR05 | Edit / Delete Transactions | **Yes** | 1 |
+| FR06 | Categorize Transaction Automation | **Yes** | 1 |
+| FR07 | Set Custom Budgets | **Yes** | 2 |
+| FR08 | Budget Visual Insights | **Yes** | 2 |
+| FR09 | Budget Limit Alerts | **Yes** | 4 |
+| FR10 | AI Spending Patterns | **Yes** | 3 |
+| FR11 | Detect Anomalies | **Yes** | 3 |
+| FR12 | AI Suggestions | **Yes** | 3 |
+| FR13 | Interactive Reports | **Yes** | 4 |
+| FR14 | Graphical Representations | **Yes** | 2 |
+| FR15 | Investment Management | **Yes** | 2 |
+| FR16 | Real‑time Investment Tracking | **Yes** | 2 |
+| FR17 | Label Investments | **Yes** | 2 |
+| FR18 | Export Reports | **Yes** | 4 |
+| FR19 | Set Financial Goals | **Yes** | 3 |
+| FR20 | Track Progress Toward FG | **Yes** | 3 |
+| FR21 | Investment Strategies | **No** | — |
+
+---
 
 ---
 
