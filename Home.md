@@ -26,6 +26,7 @@
 - [Meeting 14 - AI Integration ](Meeting-14)
 - [Meeting 15 - AI Integration ](Meeting-15)
 - [Meeting 16 - AI Integration ](Meeting-16)
+- [Meeting 17 - AI Integration ](Meeting-17)
 
 ---
 
