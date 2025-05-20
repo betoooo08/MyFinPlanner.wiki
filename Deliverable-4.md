@@ -286,10 +286,11 @@
   - Any blockers?  
 - Product‑Owner meetings recorded.
 
+- **Weekly Meetings available at Project's wiki**  
+
 ### 6.3 🔄 **Retrospective**
-- **Continue:** …  
-- **Start:** …  
-- **Stop:** …  
+
+- Available at Project's Wiki
 
 ---
 
