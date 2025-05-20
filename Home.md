@@ -23,6 +23,9 @@
 - [Meeting 11 - HomePage implementation and UI Enhancements ](Meeting-11)
 - [Meeting 12 - Goal Tracking & Budget Linking ](Meeting-12)
 - [Meeting 13 - AI Integration ](Meeting-13)
+- [Meeting 14 - AI Integration ](Meeting-14)
+- [Meeting 15 - AI Integration ](Meeting-15)
+- [Meeting 16 - AI Integration ](Meeting-16)
 
 ---
 
