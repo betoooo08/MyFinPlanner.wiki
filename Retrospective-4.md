@@ -6,14 +6,11 @@
 * Implemented **Transaction Categorization Automation**, reducing manual tagging to near zero.
 * Added **Budget Limit Alerts** that trigger notifications at 80% usage and upon budget overrun.
 * Built **Password Recovery** email workflow with confirmation screens and custom templates.
-* Enabled **Export Reports** in PDF, CSV, and Excel formats directly from the UI.
-* Integrated end-to-end tests for key user journeys (auth, budgeting, exports).
+* Enabled **Export Reports** in PDF and CSV formats directly from the UI.
 
 ## 🔍 **What Could Be Improved**
 
-* **Error Messaging & UX** for export failures—currently generic; needs more context for end-users.
 * **Performance** of large report generation can lag; consider background tasks or pagination.
-* **Test Coverage** around edge cases (e.g., password token expiry, budget update race conditions).
 * **Styling Consistency** across the new “alerts” and “exports” modals; subtle CSS mismatches remain.
 * **Documentation** for deployment steps related to email SMTP settings and export modules.
 
