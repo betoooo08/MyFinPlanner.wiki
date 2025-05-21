@@ -28,5 +28,4 @@
 ## Reporting and Goal Tracking
 - **FR18 Export Reports:** The system COULD allow users to export reports in formats such as PDF and CSV.  
 - **FR19 Set Financial Goals:** The system MUST allow users to set financial goals (e.g., saving for a house, an emergency fund, or a vacation).  
-- **FR20 Track Progress Toward Financial Goals:** The system SHOULD track progress toward financial goals and provide AI-driven recommendations to achieve them faster.  
-- **FR21 Investment Strategies:** The system COULD integrate with investment features to suggest optimal saving or investment strategies based on user goals.  
+- **FR20 Track Progress Toward Financial Goals:** The system SHOULD track progress toward financial goals and provide AI-driven recommendations to achieve them faster.
