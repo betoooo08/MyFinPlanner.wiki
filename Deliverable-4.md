@@ -27,7 +27,6 @@
 | FR18 | Export Reports | ✅ | 4 |
 | FR19 | Set Financial Goals | ✅ | 3 |
 | FR20 | Track Progress Toward FG | ✅ | 3 |
-| FR21 | Investment Strategies | ❌ | — |
 
 ---
 
