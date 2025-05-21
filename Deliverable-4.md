@@ -237,13 +237,21 @@
 
 ## 3️⃣ **Usability Analysis**
 
-| **Comment / Observation** | **Possible Improvement Action** | **Implemented** |
-|---------------------------|---------------------------------|-----------------|
-|                           |                                 | Yes / No         |
-|                           |                                 |                 |
-|                           |                                 |                 |
-|                           |                                 |                 |
-|                           |                                 |                 |
+| **Comment / Observation**                                       | **Possible Improvement Action**                                                                   | **Implemented** |
+|----------------------------------------------------------------|--------------------------------------------------------------------------------------------------|-----------------|
+| Home page layout feels cramped and visually inconsistent.      | Redesign the home page with improved spacing, responsive sections, and a consistent visual hierarchy. | No              |
+| User profile dropdown menu missing in header.                  | Display user avatar with a dropdown for profile access and logout.                               | Yes             |
+| Overall UI appears truncated and lacks cohesion.               | Standardize design across all pages using fluid layouts, consistent padding, and unified styling. | No              |
+| Dark mode toggle needs refinement.                             | Ensure theme persistence and toggle button in the header works consistently across pages.         | Yes             |
+| “About Us” is not accessible in the main navigation.           | Add an “About Us” link to the header navigation bar for easy access.                              | No              |
+| Header area is underutilized.                                  | Leverage header space for key calls-to-action and streamlined navigation elements.                | No              |
+| Investment charts lack a trend-line overlay.                   | Add trend lines to investment performance charts to highlight long-term movements.               | No              |
+| Dashboard cannot filter data by date.                          | Implement date-range filters on the dashboard to let users customize their data view.            | No              |
+| Budget alerts are not prominent enough.                        | Enhance budget notifications with toast messages or modal pop-ups when thresholds are reached.   | No              |
+| No way to add new categories within the transaction form.      | Enable inline category creation in the transaction form (e.g., a “+ New Category” option).       | No              |
+| Transactions are not color-coded for type distinction.         | Apply green styling for income rows and red for expenses to improve visual clarity.              | No              |
+| Report export to CSV and PDF is functioning correctly.         | Users can download reports as PDF and CSV directly from the UI with proper formatting.           | Yes             |
+| CSV export for reports needs improvement (format & headers).   | Refine CSV export to include descriptive column headers, correct delimiters, and proper encoding. | No              |
 
 ---
 
