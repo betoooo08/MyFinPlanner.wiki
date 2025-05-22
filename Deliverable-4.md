@@ -267,7 +267,7 @@
 
 ## 5️⃣ **Video**
 
-- 🔗 **Link:** \<YouTube / Vimeo URL\>  
+- 🔗 **Link:** https://youtu.be/8erSQ9jG2E8  
 - ⏱️ Length: 4‑5 minutes  
 - 👥 All team members appear  
 
